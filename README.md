@@ -1,16 +1,31 @@
-# Mohamed ALAOUI MHAMMEDI
+![xxepbf — Cybersecurity Profile](./banner.svg)
 
-Étudiant en **Licence Sciences et Techniques (LST) Cybersécurité** à la FST de Fès, après un **DEUG en Mathématiques et Informatique (Mention Bien)** à la FSDM.  
-À la recherche d'un **stage de fin d'études (PFE)** en cybersécurité, sécurité des réseaux ou analyse de trafic.
+```yaml
+# ~/.profile.yml
+identity:   Mohamed ALAOUI MHAMMEDI (xxepbf)
+education:  LST Cybersécurité  |  DEUG Mathématiques & Informatique (Mention Bien)
+focus:      Network Security · Packet Analysis · Linux Systems · Risk Governance
+status:     Open to PFE Internship (Cybersecurity / Networks)
+```
 
-## Domaines d'intérêt
-- **Réseaux & Analyse de trafic** : TCP/IP, VLAN (802.1Q), OSPF, RIPv2, ACL Cisco IOS, WPA2-Enterprise / RADIUS, Wireshark, tcpdump, ntopng
-- **Sécurité & Gouvernance** : ISO 27001/27005, EBIOS, MEHARI, FEROS, détection d'anomalies (IDS / IPS / SIEM)
-- **Systèmes & Développement** : Linux, Bash, Docker, Python, C, C++, PHP, JavaScript, SQL / MySQL
+### Stack & Domains
 
-## Dépôts
-- [`cisco-packet-tracer-labs`](https://github.com/xxepbf/cisco-packet-tracer-labs) — Architectures réseaux et sécurité sous Cisco Packet Tracer (VLANs 802.1Q, ACLs, WPA2-Enterprise / RADIUS, ARP/ICMP/fragmentation, RIPv2, OSPF).
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Networks & Traffic** | `TCP/IP` `VLAN 802.1Q` `OSPF` `RIPv2` `Cisco ACL` `WPA2-Enterprise / RADIUS` `Wireshark` `tcpdump` `ntopng` |
+| **Security & GRC** | `ISO 27001 / 27005` `EBIOS` `MEHARI` `FEROS` `IDS / IPS / SIEM` |
+| **Systems & Code** | `Linux` `Bash` `Docker` `C` `C++` `Python` `PHP` `JavaScript` `SQL / MySQL` |
 
-## Contact
-- LinkedIn : [mohamed-alaoui-mhammedi](https://www.linkedin.com/in/mohamed-alaoui-mhammedi/)
-- Email : mohamedmhammedialaoui@gmail.com
+### Repositories
+- [`cisco-packet-tracer-labs`](https://github.com/xxepbf/cisco-packet-tracer-labs) — Architectures réseaux sous Cisco Packet Tracer : diagnostic ARP/ICMP & fragmentation IPv4, routage statique, RIPv2 et OSPF.
+
+---
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mohamed-alaoui-mhammedi/">
+    <img src="https://img.shields.io/badge/LinkedIn-mohamed--alaoui--mhammedi-11151d?style=flat-square&logo=linkedin&logoColor=eab308&labelColor=991b1b" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mohamedmhammedialaoui@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mohamedmhammedialaoui%40gmail.com-11151d?style=flat-square&logo=gmail&logoColor=eab308&labelColor=21262d" alt="Email" />
+  </a>
+</p>
